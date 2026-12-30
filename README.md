@@ -27,6 +27,10 @@ A **Instaloader cookbook** — Instagram data collection from the command line. 
 
 Researchers who collect public Instagram posts and profiles for analysis.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
